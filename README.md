@@ -16,9 +16,9 @@
 
 ## 💖 Today's Compliment
 
-> ✨ **Every small step counts. 🎉**
+> ✨ **Your persistence is your superpower. ✨**
 
-📅 **Last Updated:** 06 December 2026
+📅 **Last Updated:** 07 December 2026
 
 🤖 *Updated automatically using GitHub Actions.*
 
