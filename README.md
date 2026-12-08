@@ -16,9 +16,9 @@
 
 ## 💖 Today's Compliment
 
-> ✨ **Your persistence is your superpower. ✨**
+> ✨ **Keep going, you're doing great. 💖**
 
-📅 **Last Updated:** 07 December 2026
+📅 **Last Updated:** 08 December 2026
 
 🤖 *Updated automatically using GitHub Actions.*
 
