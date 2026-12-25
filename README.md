@@ -16,9 +16,9 @@
 
 ## 💖 Today's Compliment
 
-> ✨ **You are capable of amazing things. 🌸**
+> ✨ **Your future self is cheering for you. 🌼**
 
-📅 **Last Updated:** 24 December 2026
+📅 **Last Updated:** 25 December 2026
 
 🤖 *Updated automatically using GitHub Actions.*
 
